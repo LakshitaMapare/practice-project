@@ -17,3 +17,16 @@ function welcome(name) {
 }
 
 console.log(welcome("Lakshita"));
+
+
+
+function add(a, b) {
+    return a + b;
+  }
+  
+  let p= add(20,6) %2
+  console.log(p)
+  
+  const multiply = (a, b) => a * b;
+  console.log(multiply(3,7));
+  

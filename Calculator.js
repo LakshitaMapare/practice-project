@@ -26,8 +26,3 @@ console.log("Division:", divide(10, 5));
 
 
 
-function modulus(a, b) {
-    return a % b;
-}
-
-console.log("Modulus:", modulus(10, 3));
